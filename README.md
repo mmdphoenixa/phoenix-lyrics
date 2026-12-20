@@ -4,9 +4,9 @@ Synced lyrics library for [Phoenix Player](https://github.com/mmdphoenixa/phoeni
 
 ## Convention
 
-- One `.lrc` file per song, named exactly: `Artist - Title.lrc`
+- One lyrics file per song, named exactly: `Artist - Title.lrc` (`.lrk` files are accepted too)
 - UTF-8 encoding, standard LRC timestamps (`[mm:ss.xx] text`)
-- Files can live at the repository root or inside folders (for example `lyrics/` or per-artist folders); Phoenix Player searches all `.lrc` paths in this repository.
+- Files can live at the repository root or inside folders (for example `lyrics/` or per-artist folders); Phoenix Player searches all `.lrc`/`.lrk` paths in this repository.
 
 ## Example
 
